@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ck42x/traffic",
+  "title": "ck42x Hostile Traffic",
+  "description": "Hostile traffic digest for a public host: bot fingerprints, hit counts by block. Paid, 1,000 sats.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.ck42x.com/api/v2",
+  "repository": {
+    "url": "https://github.com/lordbuffcloud/ck42x-traffic-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.ck42x.com/api/v2/mcp"
+    }
+  ]
+}
