@@ -36,6 +36,27 @@ The endpoint is live and paid in Bitcoin Lightning over [L402](https://github.co
 npx tsx client.ts
 ```
 
+### stdio clients
+
+Clients that only speak stdio (Claude Desktop, Cursor, mcp-inspector) can use the bundled bridge, which forwards to the hosted endpoint:
+
+```bash
+npx -y github:lordbuffcloud/ck42x-traffic-mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "ck42x-traffic": {
+      "command": "npx",
+      "args": ["-y", "github:lordbuffcloud/ck42x-traffic-mcp"]
+    }
+  }
+}
+```
+
+`CK42X_MCP_URL` overrides the endpoint for testing against a staging lane.
+
 ## Terms
 
 Data is best-effort, refreshed continuously, and sold as-is. Payment is final; a settled payment is credited to the presented preimage, not to an identity, so keep it. Premium tier (raw per-hit rows, 30 days, 18,750 sats) lives at `https://www.ck42x.com/api/v2/keys/premium`.

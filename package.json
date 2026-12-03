@@ -1,0 +1,13 @@
+{
+  "name": "ck42x-traffic-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP server selling a hostile-traffic digest for a public host, paid in Lightning over L402.",
+  "type": "module",
+  "bin": { "ck42x-traffic-mcp": "bin/mcp-stdio.js" },
+  "files": ["bin/"],
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/lordbuffcloud/ck42x-traffic-mcp.git" },
+  "keywords": ["mcp", "l402", "lightning", "bitcoin", "traffic", "ai-agents"],
+  "scripts": { "probe": "tsx client.ts" }
+}
